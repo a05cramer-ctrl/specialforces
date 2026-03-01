@@ -4,8 +4,8 @@ import ScrollTank from './ScrollTank'
 import HoloWeapons from './HoloWeapons'
 import './App.css'
 
-const CONTRACT_ADDRESS = 'PASTE_YOUR_CA_HERE'
-const TWITTER_URL = 'https://x.com/SpecialForcesCoin'
+const CONTRACT_ADDRESS = 'Soon'
+const TWITTER_URL = 'https://x.com/SpecialForces_p'
 
 function App() {
   const { play } = useBattlefieldSound()
